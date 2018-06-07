@@ -1,16 +1,21 @@
 
-# Service Dockerization Steps
+# This Repo for Learning Below DevOps Concepts.
 
-## 1] Vault
-   1.1 Create a Vault repo with the service name.
+## 1] GitHub
 
-   1.2 Create all environments under this service [ Dev_engg ,Dev,Stage and Prod]
+## 2]  Maven
 
-   1.3 Add certificate file under the specifi environment. 
+## 3]  NPM
 
-## 2] Docker 
-   2.1 Create a Docker Repository in DockerHub.
+## 4] Jenkins
 
-   2.2 Add the Repo in CI team and need to give the permission.
+## 5] Ansible
 
+## 6] Docker
+
+## 7] Vault
+
+## 8] Shell Script
+
+## 9] Interview Questions
 
